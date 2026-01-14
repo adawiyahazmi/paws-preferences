@@ -1,0 +1,25 @@
+# 🐾 Paws & Preferences
+
+A mobile-first web application that helps users discover their favourite cats through swipe gestures.
+
+## ✨ Features
+- Swipe right to like, swipe left to dislike
+- Smooth animations and visual feedback
+- Mobile-optimized touch interactions
+- Summary screen showing liked cats
+- Cat images sourced from Cataas API
+
+## 🛠 Tech Stack
+- HTML
+- CSS
+- Vanilla JavaScript
+- Touch Events API
+
+## 🎯 UX Focus
+The app was designed with a mobile-first approach, inspired by familiar swipe-based interfaces. Clear visual cues, smooth animations, and a simple flow were prioritised to ensure an intuitive and pleasant user experience.
+
+## 🚀 Live Demo
+👉 https://yourusername.github.io/paws-preferences/
+
+## 📂 Source Code
+👉 https://github.com/yourusername/paws-preferences

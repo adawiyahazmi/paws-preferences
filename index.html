@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Paws & Preferences</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>  
+  <h1>🐾 Paws & Preferences</h1>
+<div id="progress"></div>
+
+<div id="card-container">
+  <div class="label like" id="like-label">LIKE</div>
+  <div class="label nope" id="nope-label">NOPE</div>
+  <img id="cat-card" src="" alt="Cat">
+</div>
+
+<div class="buttons">
+  <button class="nope-btn" onclick="dislikeCat()">❌ Dislike</button>
+  <button class="like-btn" onclick="likeCat()">❤️ Like</button>
+</div>
+
+<div id="summary" class="hidden">
+  <h2>You liked <span id="like-count"></span> cats 😺</h2>
+  <div id="liked-cats"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
