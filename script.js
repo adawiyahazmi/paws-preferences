@@ -12,9 +12,10 @@ const likedCatsDiv = document.getElementById("liked-cats");
 
 let startX = 0;
 
-const cats = Array.from({ length: TOTAL_CATS }, () =>
-  `https://cataas.com/cat?${Math.random()}`
+const cats = Array.from({ length: TOTAL_CATS }, (_, i) =>
+  `https://cataas.com/cat?width=400&height=400&cache=${Date.now() + i}`
 );
+
 
 function updateUI() {
   catCard.src = cats[index];
